@@ -8,6 +8,8 @@ router.post("/create" , verifyToken , notesController.createNotes);
 
 router.get("/" , verifyToken , notesController.getUserNotes);
 
+router.get("/note/:id" , verifyToken , notesController.getDetailsForEdit);
+
 router.get("/search" , verifyToken , notesController.searchNotes);
 
 router.put("/:id" , verifyToken , notesController.editNotes);
